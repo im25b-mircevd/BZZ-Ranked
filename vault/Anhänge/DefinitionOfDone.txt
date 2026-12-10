@@ -1,0 +1,15 @@
+Definition of Done
+
+Eine User Story ist Done, wenn alle Punkte erfüllt sind.
+
+Alle Akzeptanzkriterien sind erfüllt
+
+Die Funktion wurde von einer zweiten Person getestet
+
+Das Layout entspricht dem Figma-Prototyp
+
+Der Code ist kommentiert
+
+Keine bekannten Fehler offen
+
+Der Product Owner hat die Story abgenommen

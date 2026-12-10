@@ -1,0 +1,36 @@
+Projekt: BZZ Ranked Sprint: Sprint 1 Datum: 25.11.2026
+Teilnehmende: PO, Scrum Master, Entwicklungsteam
+
+
+
+Sprintziel
+
+Sprintziel: „Lernende können sich anmelden und ihre Hausaufgaben eintragen, abgeben und dafür XP sammeln“
+
+
+
+Ausgewählte Product Backlog Items
+
+Registrierung / Prio 5 (L)
+Hausaufgaben-Liste ansehen / Prio 5 (S)
+Datei hochladen / Prio 5 (M)
+Profil erstellen / Prio 3 (S)
+Aufgabe als erledigt markieren / Prio 3 (S)
+Benachrichtigung vor Abgabefrist / Prio 3 (M)
+Level aufsteigen / Prio 2 (L)
+
+
+
+Verantwortlichkeiten
+
+Dev1: Registrierung (L) + Profil erstellen (S)
+Dev2: Hausaufgaben-Liste ansehen (S) + Aufgabe als erledigt markieren (S) + Level aufsteigen (L)
+Dev3: Datei hochladen (M) + Benachrichtigung vor Abgabefrist (M)
+
+
+
+Risiken & Offene Fragen
+
+Registrierung und Level aufsteigen sind beide L, sie bestimmen, ob wir das Sprintziel schaffen → früh melden, falls es klemmt
+BZZ-Login: echte Anbindung oder Testdaten? → PO
+Level aufsteigen braucht XP, also muss Aufgabe als erledigt markieren zuerst fertig sein → Dev2 plant in dieser Reihenfolge
